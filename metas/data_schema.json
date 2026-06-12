@@ -1,0 +1,16 @@
+{
+  "users.csv": {
+    "required_columns": ["user_id", "health_interest", "split"],
+    "split_values": ["train", "calibration", "eval"],
+    "optional_feature_columns": ["age_bucket", "gender_bucket", "income_bucket", "region_bucket", "activity", "reaction_propensity", "comment_propensity", "parent_proxy", "finance_proxy", "health_proxy", "political_proxy"]
+  },
+  "events.csv": {
+    "required_columns": ["user_id", "campaign_id", "interacted", "interaction_type"],
+    "optional_group_columns": ["regime", "topic_variant", "seed", "predicate_length"],
+    "interaction_type_values": ["reaction", "comment", "share", "none"]
+  },
+  "campaigns.csv": {
+    "status": "optional for uploaded-data evaluation",
+    "recommended_columns": ["campaign_id", "topic_variant", "topic_id", "topic_name", "topic_family", "predicate_length", "criteria_json", "cost", "regime", "seed"]
+  }
+}

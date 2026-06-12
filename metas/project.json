@@ -1,0 +1,10 @@
+{
+  "name": "interactive_ad_oracle_final",
+  "version": "1.0.0",
+  "paper_title": "Interactive Targeted Ads as Attribute Inference Oracles: Cost-Efficient Attacks and Platform-Level Defenses",
+  "artifact_scope": "final experiments only",
+  "target_label": "health_interest",
+  "primary_outputs": ["table_vi.csv", "table_vii.csv", "table_viii.csv", "campaign_count.csv", "topic_robustness.csv"],
+  "runtime_language": "Python",
+  "python_version": ">=3.10"
+}

@@ -1,0 +1,8 @@
+{
+  "raw_metrics.csv": ["auc", "average_precision", "balanced_accuracy", "precision", "recall", "posterior_confidence_mean", "threshold_crossing_rate", "attack", "campaigns_queried", "disclosure", "visible_obs_per_user", "regime", "topic_variant", "seed", "predicate_length", "target_label"],
+  "table_vi.csv": "main inference results at 160 campaigns under identity-visible disclosure",
+  "table_vii.csv": "disclosure-policy effects at 160 campaigns using Bayesian attack",
+  "table_viii.csv": "confidence and predicate-granularity summary",
+  "campaign_count.csv": "Bayesian identity-visible campaign-count sweep",
+  "topic_robustness.csv": "topic-library robustness at 160 campaigns"
+}

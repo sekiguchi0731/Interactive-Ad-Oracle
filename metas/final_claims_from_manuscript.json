@@ -1,0 +1,10 @@
+{
+  "reported_main_bayesian_auc": 0.636,
+  "reported_main_supervised_auc": 0.636,
+  "reported_high_interaction_bayesian_auc": 0.654,
+  "reported_high_interaction_supervised_auc": 0.653,
+  "reported_main_visible_obs_per_user": 1.042,
+  "reported_high_interaction_visible_obs_per_user": 1.334,
+  "reported_aggregate_auc": 0.500,
+  "interpretation": "repeated identity-visible campaigns produce measurable but bounded inference signal; disclosure policy dominates the evaluated user-level oracle"
+}
